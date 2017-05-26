@@ -1,6 +1,6 @@
-A triangular subdivision △(a,b)  and a square subdivision □(c,d) are _compatible_ if:
+A triangular subdivision △(a,b)  and a quad subdivision □(c,d) are _compatible_ if:
 * The same number of vertices lie along the base edge. (equivalent to gcd(a, b) = gcd(c, d))
-* The same number of edges cross the base edge. 
+* The same number of edges cross the base edge (excluding ones that meet a vertex at the edge). 
 * The same number of edges lie on the base edge. (only affects Class I, equivalent to #3 below)
 * Something about edges that crosses the base edge not creating repeated edges
 
@@ -14,6 +14,10 @@ Therefore:
 7. □(1,1) has 2 vertices lying on the base edge, no edges crossing the base edge, and no edges lying on the base edge. There is no compatible △.
 8. By 7 and 2, □(n,n) is not compatible with any △. (Class II squares)
 9. If □(a_1,b_1) is compatible with △(c_1,d_1), and □(a_2,b_2) is compatible with △(c_2,d_2), it does not follow that the composed subdivision □(a_1,b_1)□(a_2,b_2) is compatible with △(c_1,d_1)△(c_2,d_2). △(1,1)△(1,1) = △(3,0); □(1,2)□(1,2) = □(4,3); □(1,2)□(2,1) = □(5,0)
+10. □(2,3) is compatible with △(2,1), but □(2,3) is not compatible with △(1,2) due to repeated edges.
+11. □(4,1) and □(1,4) are also compatible with △(2,1) (?)
+12. □(5,2) is compatible with △(3,1)
+13. □(2,7) is compatible with △(3,2)
 
 Questions:
 * Is there at most one △ compatible with each □? If so, is there a (partial) function from △(a, b) to □(c, d)?
