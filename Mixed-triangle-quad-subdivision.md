@@ -1,8 +1,9 @@
 A triangular subdivision △(a,b)  and a quad subdivision □(c,d) are _compatible_ if:
-* The same number of vertices lie along the base edge. (equivalent to gcd(a, b) = gcd(c, d))
-* The same number of edges cross the base edge (excluding ones that meet a vertex at the edge). 
-* The same number of edges lie on the base edge. (only affects Class I, equivalent to #3 below)
-* Something about edges that crosses the base edge not creating repeated edges
+* The same number of vertices lie along the base edge. This is equivalent to `gcd(a, b) - 1 = gcd(c, d) - 1`
+* The same number of edges cross the base edge, excluding ones that meet a vertex at the edge. This is equivalent to 
+`2a + 2b - 3gcd(a,b) = c + d - 2gcd(c, d)`. Since the above requires the `gcd` s to be equal, `c + d + g = 2(a + b)` where `g = gcd(a, b) = gcd(c, d)`. As a consequence, for there to be a compatible △ for □(c,d), `c + d + g` must be even.
+* The same number of edges lie on the base edge. (only affects Class I. Under the usual definition of gcd, the above equation covers this.)
+* Something about edges that cross the base edge not creating repeated edges
 
 Therefore:
 1. □(1,0) is compatible with △(1,0)
