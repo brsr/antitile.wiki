@@ -15,4 +15,8 @@ Therefore:
 8. By 7 and 2, □(n,n) is not compatible with any △. (Class II squares)
 9. If □(a_1,b_1) is compatible with △(c_1,d_1), and □(a_2,b_2) is compatible with △(c_2,d_2), it does not follow that the composed subdivision □(a_1,b_1)□(a_2,b_2) is compatible with △(c_1,d_1)△(c_2,d_2). △(1,1)△(1,1) = △(3,0); □(1,2)□(1,2) = □(4,3); □(1,2)□(2,1) = □(5,0)
 
+Questions:
+* Is there at most one △ compatible with each □? If so, is there a (partial) function from △(a, b) to □(c, d)?
+* If not, can another criteria be added to make it so?
+
 Some of this was determined by staring at [Category:Subdivision_triangles](https://commons.wikimedia.org/wiki/Category:Subdivision_triangles) and [Category:Subdivision_squares](https://commons.wikimedia.org/wiki/Category:Subdivision_squares) on Wikimedia Commons.
